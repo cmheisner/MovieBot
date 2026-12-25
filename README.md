@@ -213,6 +213,10 @@ When `DEV_MODE=true`, all slash commands are rejected (ephemeral error) for anyo
 
 ---
 
+## Movie night listener (optional, separate bot)
+
+`listener/` is a second, independent bot (Node) that joins the movie night voice channel for the bonfire stage. MovieBot does not need it. See [listener/README.md](listener/README.md).
+
 ## Deploying to Fly.io (Free Hosting)
 
 **1. Install the Fly CLI**

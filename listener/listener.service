@@ -1,0 +1,18 @@
+# systemd unit: copy to /etc/systemd/system/movie-listener.service (paths as in the main README's crontab)
+[Unit]
+Description=Movie night listener
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+User=moviebot
+WorkingDirectory=/home/moviebot/MovieBot/listener
+ExecStart=/usr/bin/env node src/index.js
+Restart=always
+RestartSec=10
+NoNewPrivileges=true
+ProtectSystem=strict
+PrivateTmp=true
+
+[Install]
+WantedBy=multi-user.target
